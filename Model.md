@@ -5,7 +5,7 @@
 
 함수로 설명하는 주요 기능
 1. 배경 제거
-`remove_background(image_path) 함수는 rembg 라이브러리를 사용하여 이미지의 배경을 제거합니다.
+`remove_background(image_path)` 함수는 rembg 라이브러리를 사용하여 이미지의 배경을 제거합니다.
 
 2. 신체 부위 감지
 `detect_body_parts(image_path, rimg) 함수는 OpenPose를 사용하여 이미지에서 신체 부위를 감지합니다. 이 함수는 15개의 주요 관절 위치를 반환합니다.
