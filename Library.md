@@ -14,6 +14,7 @@
 * fastapi: 0.111.0 - API 구축을 위한 프레임워크
 * uvicorn: 0.30.1 - fastapi를 실행하는 데 사용
 
+# 설치 방법
 
 ```
 pip install -r requirements.txt
