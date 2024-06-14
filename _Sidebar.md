@@ -7,4 +7,4 @@
 
 ### Model
 
-* [Model]()
+* [Model](https://github.com/GraduationProject-FashionApp/stylefinder-Model/wiki/Model)
