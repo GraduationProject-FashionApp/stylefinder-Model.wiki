@@ -96,6 +96,7 @@ PostgreSQL 데이터베이스에 연결하여 검색된 이미지의 메타데�
 ### 기본 사용 예제
 다음은 FastAPI를 사용하여 간단한 API를 만드는 예제입니다.
 
+```
 from fastapi import FastAPI
 
 app = FastAPI()
@@ -107,7 +108,7 @@ def read_root():
 @app.get("/items/{item_id}")
 def read_item(item_id: int, q: str = None):
     return {"item_id": item_id, "q": q}
-
+```
 이 예제는 FastAPI 애플리케이션을 생성하고 두 개의 엔드포인트를 정의합니다. / 엔드포인트는 "Hello World" 메시지를 반환하며, /items/{item_id} 엔드포인트는 경로 매개변수와 쿼리 매개변수를 처리하여 JSON 응답을 반환합니다.
 
 설치 및 실행
