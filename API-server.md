@@ -64,3 +64,21 @@ pip install "uvicorn[standard]"
 
 uvicorn main:app --reload
 여기서 main은 FastAPI 애플리케이션이 정의된 Python 파일의 이름이며, app은 FastAPI 인스턴스입니다. --reload 옵션은 코드 변경 시 자동으로 서버를 재시작하도록 합니다.
+
+## API 동작 절차 및 사용법
+
+faiss를 사용하여 PostgreSQL에 들어있는 이미지들의 벡터화 진행, 벡터 DB에 아이디와 벡터 매핑 후 벡터 DB의 Index를 저장
+
+fastapi로 전달된 이미지 또한 같은 방식으로 벡터화 후 벡터 DB에서 검색 진행
+```
+   index = faiss.read_index("faiss_index2.index")
+
+   # query_vector는 Input 이미지의 벡터
+   D, I = index.search(query_vector,k)
+```
+I에 Similarity가 높은 순(가장 유사한 이미지)으로 정렬
+가장 높은 순에 이미지 k개를 선정해 PostgreSQL에 query를 진행해 이미지의 세부 데이터를 받아오고 API를 반환
+
+
+
+
