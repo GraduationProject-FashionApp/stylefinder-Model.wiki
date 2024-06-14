@@ -3,4 +3,4 @@
 
 
 ### API 
-* [API Server]()
+* [API Server](https://github.com/GraduationProject-FashionApp/stylefinder-Model/wiki/API-server)
