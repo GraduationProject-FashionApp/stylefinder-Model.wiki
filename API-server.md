@@ -79,6 +79,11 @@ fastapi로 전달된 이미지 또한 같은 방식으로 벡터화 후 벡터 D
 I에 Similarity가 높은 순(가장 유사한 이미지)으로 정렬
 가장 높은 순에 이미지 k개를 선정해 PostgreSQL에 query를 진행해 이미지의 세부 데이터를 받아오고 API를 반환
 
+연결이 종료되도 백그라운드에서 API가 작동될 수 있도록 nohup을 사용하여 API 서버 실행
+
+```
+   nohup uvicorn main2:app --host 0.0.0.0 --port 8005 &
+```
 
 
 
