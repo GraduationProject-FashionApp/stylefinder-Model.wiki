@@ -113,9 +113,10 @@ def read_item(item_id: int, q: str = None):
 
 설치 및 실행
 FastAPI를 설치하려면 다음 명령어를 사용합니다.
-
+```
 pip install fastapi
 pip install "uvicorn[standard]"
+```
 애플리케이션을 실행하려면 uvicorn을 사용합니다.
 
 uvicorn main:app --reload
