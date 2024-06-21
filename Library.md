@@ -1,5 +1,5 @@
 # Installation Environment
-* * Python 3.10.12
+* Python 3.10.12
 
 # Key libraries
 
